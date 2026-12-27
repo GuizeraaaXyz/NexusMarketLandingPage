@@ -21,3 +21,26 @@ header{height:72px;border-color:#ffffff12}
 .linear-showcase::after{content:"";position:absolute;inset:auto -2px -2px;height:18%;background:linear-gradient(transparent,#08090b);pointer-events:none}
 @media(max-width:800px){.linear-hero{padding:70px 0 0}.linear-hero h1{font-size:clamp(44px,11vw,72px)}.linear-hero p{font-size:15px}.linear-hero .eyebrow{font-size:9px;letter-spacing:.8px}.linear-showcase{margin-top:50px}.showcase-frame{padding:3px;transform:none;border-radius:9px}.showcase-frame img{border-radius:5px}.linear-showcase::after{height:10%}}
 @media(prefers-reduced-motion:reduce){.showcase-frame{transform:none}}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.brand-logo {
+  display: block;
+  width: 190px;
+  height: auto;
+  object-fit: contain;
+}
+
+footer .brand-logo {
+  width: 155px;
+}
+
+@media (max-width: 768px) {
+  .brand-logo {
+    width: 155px;
+  }
+}
