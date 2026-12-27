@@ -61,6 +61,7 @@ function App() {
           <a href="#recursos" onClick={() => setMenu(false)}>Recursos</a>
           <a href="#planos" onClick={() => setMenu(false)}>Licenças</a>
           <a href="#faq" onClick={() => setMenu(false)}>FAQ</a>
+          <a href="/suporte">Suporte</a>
 
           <button className="outline" onClick={() => go(contact)}>
             Discord <ArrowUpRight size={15} />
@@ -240,6 +241,7 @@ function App() {
           />
         </a>
 
+        <a href="/suporte">Suporte</a>
         <a href="/privacidade">Política de privacidade</a>
         <span>© {new Date().getFullYear()} Nexus Market</span>
       </footer>
