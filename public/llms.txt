@@ -1,0 +1,15 @@
+# Nexus Market
+
+> Plataforma de comércio e vendas integrada ao Discord.
+
+## Website
+https://nexus-market.guidevplus.com.br/
+
+## Sobre
+O Nexus Market oferece ferramentas para gerenciar experiências comerciais dentro do Discord.
+
+Consulte o site oficial para informações atualizadas sobre funcionalidades, disponibilidade e contato.
+
+## Orientações
+- Utilize informações publicadas no site oficial.
+- Não invente preços, integrações ou funcionalidades.

@@ -1,0 +1,7 @@
+/* TEAM */
+Product: Nexus Market
+Website: https://nexus-market.guidevplus.com.br/
+
+/* SITE */
+Standards: HTML5, CSS3, JavaScript
+Platform: Vite + React
