@@ -43,7 +43,7 @@ function App() {
       <header>
         <a className="brand" href="#">
           <img
-            src="/logo-nexus.png"
+            src={`${import.meta.env.BASE_URL}logo-nexus.png`}
             alt="Nexus Market"
             className="brand-logo"
           />
