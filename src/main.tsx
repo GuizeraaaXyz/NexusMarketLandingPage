@@ -240,6 +240,7 @@ function App() {
           />
         </a>
 
+        <a href="/privacidade">Política de privacidade</a>
         <span>© {new Date().getFullYear()} Nexus Market</span>
       </footer>
 
